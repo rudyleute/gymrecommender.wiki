@@ -11,11 +11,6 @@ Welcome to the Gym Finder wiki!
 ### Power Point presentation - link
 https://ferhr-my.sharepoint.com/:p:/g/personal/ms54783_fer_hr/EfjmOnGp0qJJlAN6r_UCAKcBxo_lUmZwACpw4G92dNoDUA?e=ygN56I
 
-## App Deployment
-### How to access Gym Finder?
-Navigating to https://gymrecommender.onrender.com/
-
-
 ### Current version of app: info
 
 ## Authentication  
@@ -421,10 +416,5 @@ On the same page, a create account button can be found. Clicking on it triggers 
 ![image](https://github.com/user-attachments/assets/d6ad7194-af70-4964-9859-2b88f9ca913d)
 
 The requirements for the fields are exactly the same as for the aforementioned signed-up form. Submitting the form creates an account of the selected type with the necessity for the confirmation link sent to the email to be clicked upon for the account to become active. From that moment onwards the admin account can't affect the account that it created
-
-
-### Links for access: 
-
-https://gymrecommender.onrender.com/
 
 
